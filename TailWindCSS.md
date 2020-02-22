@@ -34,6 +34,21 @@ module.exports = {
 @tailwind utilities;
 ```
 
+5. Edit `.stylelintrc` for avoid alert message for @tailwind unknown rule:
+
+```js
+{
+   ...
+   "rules": {
+     ...
+     "at-rule-no-unknown": [true, {
+       "ignoreAtRules": ["extends", "tailwind"]
+     }]
+   }
+   ...
+}
+```
+
 ### Optional: Remove unused CSS
 
 Tailwind have a lot CSS classes. Our CSS minimal size is 700-800KB.
